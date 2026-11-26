@@ -1,5 +1,5 @@
 // Paste the deployed Apps Script Web App URL here.
-const API_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
+const API_URL = "https://script.google.com/macros/s/AKfycbwQkeP1ep-bt4mplC9Mm7Xz_8b2CQIZkOdh3eu5v68hEwXM74OQU3oYi6QNGOtnbPPZ/exec";
 const API = {
   token:()=>localStorage.getItem("mc_token")||"",
   user:()=>{try{return JSON.parse(localStorage.getItem("mc_user")||"null")}catch(e){return null}},
